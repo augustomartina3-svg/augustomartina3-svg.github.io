@@ -258,6 +258,7 @@ const Viewer = (() => {
         const s = document.createElement('div'); s.className = 'slide';
         const sk = document.createElement('i'); sk.className = 'sk';
         const v = document.createElement('video'); v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true; v.preload = 'none'; v.dataset.src = src; v.setAttribute('aria-label', `${pr.title} — ${i + 1}`);
+        if (/\/reel-[^/]*\.mp4/i.test(src)) v.controls = true;   // los reels tienen voz: con controles se puede activar el sonido
         s.append(sk, v); slides.push(s); return;
       }
       // un diseño embebido de otra plataforma (Adobe Express, etc.): { embed: '<url del iframe>', ratio: '16/9' }
