@@ -269,6 +269,17 @@ const Viewer = (() => {
         const a = document.createElement('a'); a.href = src.embed; a.target = '_blank'; a.rel = 'noopener'; a.textContent = 'Ver en pantalla completa ↗';
         s.append(fr, a); slides.push(s); return;
       }
+      // varios reels o posts de Instagram en grilla: { igGrid: ['https://www.instagram.com/reel/<id>/', …], caption: 'Texto' }
+      if (src && src.igGrid) {
+        const s = document.createElement('div'); s.className = 'slide ig-grid';
+        src.igGrid.forEach((u) => {
+          const url = u.split('?')[0].replace(/\/?$/, '/');
+          const fr = document.createElement('iframe'); fr.src = url + 'embed/'; fr.title = `${pr.title} — ${/\/reel\//.test(url) ? 'reel' : 'post'} de Instagram`; fr.loading = 'lazy'; fr.allow = 'autoplay; encrypted-media; picture-in-picture'; fr.setAttribute('allowfullscreen', '');
+          s.append(fr);
+        });
+        if (src.caption) { const c = document.createElement('p'); c.className = 'bh-cap'; c.textContent = src.caption; s.append(c); }
+        slides.push(s); return;
+      }
       // un reel o post de Instagram: { reel: 'https://www.instagram.com/reel/<id>/' } o { ig: 'https://www.instagram.com/p/<id>/' } se muestra embebido, con un link de respaldo
       if (src && (src.reel || src.ig)) {
         const s = document.createElement('div'); s.className = 'slide reel';
