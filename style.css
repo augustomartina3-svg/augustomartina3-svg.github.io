@@ -1106,10 +1106,8 @@ body.viewing { overflow: hidden; }
 .pview.bh .bh-stats ul { width: 100%; max-width: none; } .pview.bh .bh-stats h4 { text-align: left; }
 .pview.bh .bh-stats h4, .pview.bh .bh-text h4 { display: block; width: 100%; text-align: left; }
 
-/* grilla de reels y posts de Instagram embebidos */
-.slide.ig-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s2); width: min(1200px, 100% - 2 * var(--pad)); margin-inline: auto; align-items: start; }
-.slide.ig-grid iframe { width: 100%; aspect-ratio: 9 / 17; height: auto; border: 0; border-radius: 8px; background: #fff; box-shadow: 0 30px 70px -40px rgba(16, 16, 40, .45); }
-.slide.ig-grid .bh-cap { grid-column: 1 / -1; }
-@media (max-width: 900px) { .slide.ig-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (max-width: 560px) { .slide.ig-grid { grid-template-columns: 1fr; } .slide.ig-grid iframe { aspect-ratio: 9 / 16.5; } }
-.pview.bh .slide.ig-grid { display: grid; width: var(--bh-w); }
+/* perfil de Instagram incrustado */
+.pview.bh .slide.ig-profile { display: grid; justify-items: center; gap: var(--s3); }
+.slide.ig-profile iframe { width: min(560px, 100%); height: min(860px, calc(100dvh - var(--head) - 120px)); border: 0; border-radius: 10px; background: #fff; box-shadow: 0 30px 70px -40px rgba(16, 16, 40, .45); }
+.slide.ig-profile .ig-btn { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--pc, #1a00ff); color: #fff; font-weight: 600; text-decoration: none; }
+.slide.ig-profile .ig-btn:hover { filter: brightness(1.1); }
