@@ -131,6 +131,24 @@ const Site = (() => {
     });
   }
   render();
+  // Archivo: placas de todos los trabajos (los de Behance abren en otra pestaña)
+  const archGrid = $('#archGrid'), archive = (DATA.archive || []).filter((a) => !a.hidden);
+  if (archGrid) {
+    $('#archCount').textContent = String(archive.length).padStart(2, '0');
+    if (!archive.length) $('#archivo').hidden = true;
+    archive.forEach((a, i) => {
+      const li = document.createElement('li'); li.style.setProperty('--i', i);
+      const b = document.createElement('a'); b.className = 'pcard pcard--arch'; b.href = a.link || '#archivo'; b.style.setProperty('--c', a.color || '#1a00ff');
+      const ext = /^https?:/.test(b.getAttribute('href'));
+      if (ext) { b.target = '_blank'; b.rel = 'noopener'; }
+      b.setAttribute('aria-label', `${a.title}${a.tags ? ' — ' + a.tags : ''}${ext ? ' (abre Behance)' : ''}`);
+      b.innerHTML = '<span class="pcard-img"><img alt="" loading="lazy" decoding="async"></span><span class="pcard-meta"><strong></strong><em></em></span>';
+      const im = $('img', b); im.onload = () => im.classList.add('loaded'); im.src = a.cover;
+      $('strong', b).textContent = a.title; $('em', b).textContent = a.tags || '';
+      if (ext) $('strong', b).insertAdjacentHTML('beforeend', '<span class="arch-out" aria-hidden="true"> ↗</span>');
+      li.appendChild(b); archGrid.appendChild(li);
+    });
+  }
   // Sobre mí: los emojis empiezan a flotar cuando la sección aparece en pantalla
   const about = $('#sobre-mi');
   if (about && 'IntersectionObserver' in window) { const obs = new IntersectionObserver((es) => es.forEach((e) => {

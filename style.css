@@ -1111,3 +1111,20 @@ body.viewing { overflow: hidden; }
 .slide.ig-profile iframe { width: min(560px, 100%); height: min(860px, calc(100dvh - var(--head) - 120px)); border: 0; border-radius: 10px; background: #fff; box-shadow: 0 30px 70px -40px rgba(16, 16, 40, .45); }
 .slide.ig-profile .ig-btn { display: inline-block; padding: 12px 22px; border-radius: 999px; background: var(--pc, #1a00ff); color: #fff; font-weight: 600; text-decoration: none; }
 .slide.ig-profile .ig-btn:hover { filter: brightness(1.1); }
+
+/* ---------- Archivo: todos los trabajos (placas horizontales, como las portadas de Behance) ---------- */
+.arch-sec { padding: clamp(48px, 9vh, 110px) var(--pad) clamp(56px, 10vh, 120px); border-top: 1px solid var(--line); }
+.arch-note { margin: 0; max-width: 46ch; font: 400 var(--t-body)/1.5 var(--font); color: var(--mute); }
+.arch-note a { color: var(--ink-2); text-decoration: underline; text-decoration-color: var(--neon); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.arch-note a:hover { text-decoration-color: var(--blue); }
+.arch-grid { grid-template-columns: repeat(auto-fill, minmax(min(100%, clamp(220px, 21vw, 340px)), 1fr)); gap: clamp(24px, 2.8vw, 40px) clamp(14px, 1.8vw, 26px); }
+.pcard--arch { text-decoration: none; color: inherit; }
+.pcard--arch .pcard-img { aspect-ratio: 808 / 632; }
+.pcard--arch .pcard-meta strong { font-size: clamp(17px, 1.3vw, 20px); }
+.arch-out { display: inline-block; font-size: .8em; color: var(--mute); opacity: 0; translate: -4px 0; transition: opacity .3s, translate .4s var(--ease), color .3s; }
+.pcard--arch:hover .arch-out, .pcard--arch:focus-visible .arch-out { opacity: 1; translate: 0 0; color: var(--c); }
+@media (hover: none) { .arch-out { opacity: 1; translate: 0 0; } }
+@media (max-width: 720px) {
+  .arch-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 12px; }
+  .pcard--arch .pcard-meta strong { font-size: 15px; }
+}
