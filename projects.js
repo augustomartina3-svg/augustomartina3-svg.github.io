@@ -82,4 +82,26 @@ window.PORTFOLIO = {
       slides: ['img/lamatanza/01.jpg', 'img/lamatanza/02.jpg', 'img/lamatanza/03.jpg', 'img/lamatanza/04.jpg', 'img/lamatanza/05.jpg', 'img/lamatanza/06.jpg', 'img/lamatanza/09.jpg', ['img/lamatanza/07-1.jpg', 'img/lamatanza/07-2.jpg', 'img/lamatanza/07-3.jpg', 'img/lamatanza/07-4.jpg'], ['img/lamatanza/08-1.jpg', 'img/lamatanza/08-2.jpg', 'img/lamatanza/08-3.jpg'], 'img/lamatanza/viveros-carrusel.mp4', 'img/lamatanza/jornada-plantacion-las-estrellas.mp4', 'img/lamatanza/jornada-forestacion-escuela.mp4', { embed: 'https://new.express.adobe.com/embedLink/urn:aaid:sc:US:df95390a-dc4d-507e-b55b-791653a440aa?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other', ratio: '16/9' }, { ig: 'https://www.instagram.com/p/Ddb0ixclLJn/' }, { ig: 'https://www.instagram.com/p/DdrU-2ulD5H/' }, { ig: 'https://www.instagram.com/p/Dd1kKDJlLaK/' }],
       info: { text: 'Piezas de comunicación ambiental para las redes del Municipio de La Matanza: convocatorias a plantaciones y jornadas, coberturas de eventos y carruseles informativos, diseñadas bajo las directrices de la identidad visual institucional del municipio.', role: 'Diseño gráfico institucional bajo directrices de marca · Social media' } },
   ],
+  /* ARCHIVO — la sección del final con todos los trabajos (incluidos los de Behance).
+     Cada placa: title, tags (rubro, separado con " · "), cover (img/archivo/<nombre>.jpg, horizontal como en Behance),
+     link (Behance, o '#<slug>' para abrir un proyecto de arriba) y color (el brillo al pasar el mouse).
+     Para sumar uno: copiá una línea. Para sacarlo: borrala. */
+  archive: [
+    { title: 'Chandra Yoga', tags: 'Diseño editorial · Social media', cover: 'img/archivo/chandra.jpg', link: 'https://www.behance.net/gallery/257061163/Chandra', color: '#d6301f' },
+    { title: 'Tag', tags: 'Identidad · Festival de arte urbano', cover: 'img/archivo/tag-festival.jpg', link: 'https://www.behance.net/gallery/236505051/Tag-Festival-de-Arte-Urbano', color: '#dbae03' },
+    { title: 'Typezine', tags: 'Editorial · Tipografía', cover: 'img/archivo/typezine.jpg', link: 'https://www.behance.net/gallery/255676069/Typezine-longinotti-2', color: '#c8102e' },
+    { title: 'Luz Brambilla Espacio de Arte', tags: 'Social media · Dirección de fotografía', cover: 'img/archivo/estudio-de-arte.jpg', link: 'https://www.behance.net/gallery/253653785/Social-Media-Estudio-de-Arte', color: '#ff2e8a' },
+    { title: 'Centro nativo', tags: 'Social media · Ilustración', cover: 'img/archivo/centro-nativo.jpg', link: 'https://www.behance.net/gallery/253337783/Social-Media-Centro-Nativo', color: '#a2bc14' },
+    { title: 'Esquemática', tags: 'Tipografía · Infografía', cover: 'img/archivo/esquematica.jpg', link: 'https://www.behance.net/gallery/247394225/Esquematica-Typo-2-Longinotti', color: '#5a2581' },
+    { title: 'Hyperfuente Vivae', tags: 'Diseño tipográfico', cover: 'img/archivo/hyperfuente-vivae.jpg', link: 'https://www.behance.net/gallery/247392877/Hyperfuente-Vivae-Tipo-2-Longinotti', color: '#3b5bdb' },
+    { title: 'Color devices', tags: 'Morfología · Color', cover: 'img/archivo/color-devices.jpg', link: 'https://www.behance.net/gallery/246173263/Color-devices-Morfo-2-Longinotti', color: '#c2447a' },
+    { title: 'Guess', tags: 'Motion · Music video teaser', cover: 'img/archivo/guess.jpg', link: 'https://www.behance.net/gallery/243340195/GUESS-Music-Video-Teaser', color: '#376e66' },
+    { title: 'Registros', tags: 'Morfología · Editorial', cover: 'img/archivo/registros.jpg', link: 'https://www.behance.net/gallery/220866957/Registros-Morfologia-2-Longinotti', color: '#4d4d4d' },
+    { title: 'Fanzine tipográfico', tags: 'Tipografía · Fanzine', cover: 'img/archivo/fanzine-tipografia.jpg', link: 'https://www.behance.net/gallery/215600871/Fanzine-Tipografia-1-Catedra-Cosgaya', color: '#2a12ff' },
+    { title: 'Postales tipográficas', tags: 'Tipografía · Editorial', cover: 'img/archivo/postales-tipograficas.jpg', link: 'https://www.behance.net/gallery/209945921/Postales-tipograficas-Catedra-Cosgaya', color: '#376e66' },
+    { title: 'Estoy en mi peak', tags: 'Identidad · Playlist de Bad Bunny', cover: 'img/archivo/playlist-bad-bunny.jpg', link: 'https://www.behance.net/gallery/186969813/Playlist-de-Bad-Bunny-Gabriele-1', color: '#ff48be' },
+    { title: 'Sistema de publicaciones', tags: 'Morfología · Sistema editorial', cover: 'img/archivo/sistema-publicaciones.jpg', link: 'https://www.behance.net/gallery/188238815/Sistema-de-Publicaciones-Morfo-1-Longinotti', color: '#7a5c3e' },
+    { title: 'Desplegable tipográfico', tags: 'Tipografía · Desplegable', cover: 'img/archivo/desplegable-tipografico.jpg', link: 'https://www.behance.net/gallery/187351449/Desplegable-tipografico-Gabriele-1', color: '#6b6b6b' },
+    { title: 'Nuveo', tags: 'Fotoproducto · Imágenes con IA', cover: 'img/nuveo.jpg', link: '#nuveo', color: '#4a7a96' },
+  ],
 };
